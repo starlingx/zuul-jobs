@@ -5,8 +5,8 @@
     name: starlingx-common-tox-linters
     parent: openstack-tox-linters
     description: |
-      Run Tox linters on debian-bullseye
-    nodeset: debian-bullseye
+      Run Tox linters on debian-trixie (Python 3.13)
+    nodeset: debian-trixie-8GB
 
 - job:
     name: starlingx-common-tox-pep8
